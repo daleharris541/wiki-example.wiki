@@ -1,13 +1,11 @@
-Welcome to the wiki-example wiki!
-
-About Lookout Security Service Edge (SSE) About Lookout Security Service Edge (SSE)
-[Zero Trust Network Access (ZTNA)
-Cloud Access Security Broker (CASB)
-Getting started Getting started
-Onboarding cloud applications and suites
-Accessing cloud applications through the Secure Cloud Workspace
-Post-onboarding tasks Post-onboarding tasks
-Configuring tenants for user access and session activity
+<br>About Lookout Security Service Edge (SSE)
+<br>[Zero Trust Network Access (ZTNA)
+<br>Cloud Access Security Broker (CASB)
+<br>Getting started Getting started
+<br>Onboarding cloud applications and suites
+<br>Accessing cloud applications through the Secure Cloud Workspace
+<br>Post-onboarding tasks Post-onboarding tasks
+<br>Configuring tenants for user access and session activity
 Managing users
 Configuring CASB for enterprise integration
 Configuring traffic steering
@@ -16,7 +14,7 @@ Setting up and managing environments
 Setting up and managing nodes
 Configuring and managing certificates
 Configuring data proxy settings
-Configuring email gateway settings)
+Configuring email gateway settings
 Configuring DPaaS settings
 Configuring logs
 Importing and exporting keys and applications
