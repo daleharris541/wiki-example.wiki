@@ -1,12 +1,12 @@
-<br>About Lookout Security Service Edge (SSE)
-<br>[Zero Trust Network Access (ZTNA)
-<br>Cloud Access Security Broker (CASB)
-<br>Getting started Getting started
-<br>Onboarding cloud applications and suites
-<br>Accessing cloud applications through the Secure Cloud Workspace
-<br>Post-onboarding tasks Post-onboarding tasks
-<br>Configuring tenants for user access and session activity
-<br>Managing users
+* About Lookout Security Service Edge (SSE)
+* Zero Trust Network Access (ZTNA)
+* Cloud Access Security Broker (CASB)
+* Getting started Getting started
+* Onboarding cloud applications and suites
+* Accessing cloud applications through the Secure Cloud Workspace
+* Post-onboarding tasks Post-onboarding tasks
+* Configuring tenants for user access and session activity
+* Managing users
 * Configuring CASB for enterprise integration
 * Configuring traffic steering
 * Working with AnyApp™ connectors
